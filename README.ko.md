@@ -204,8 +204,6 @@ NATS JetStream (CHAT_EVENTS) ──▶ consumer (chat-projection) ──▶ proj
 
 ## ☸️ 배포 (k3s)
 
-라이브 서비스: **https://chinwag.duckdns.org**
-
 k3s 매니페스트 기반 배포(Helm 불필요). 모든 배포 산출물은 [`infra/k3s`](infra/k3s)에 있다.
 
 | 산출물 | 역할 |
