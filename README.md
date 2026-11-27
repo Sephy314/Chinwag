@@ -6,8 +6,6 @@
 
 **A real-time streaming chat service · Go microservice architecture**
 
-🔗 **Live service: [https://chinwag.duckdns.org](https://chinwag.duckdns.org)**
-
 [![Go](https://img.shields.io/badge/Go-1.26+-00ADD8?logo=go&logoColor=white)](https://go.dev)
 [![Echo](https://img.shields.io/badge/Echo-v5-00ADD8?logo=go&logoColor=white)](https://echo.labstack.com/)
 [![NATS](https://img.shields.io/badge/NATS-JetStream-27AAE1?logo=natsdotio&logoColor=white)](https://nats.io/)
