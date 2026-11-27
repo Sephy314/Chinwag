@@ -229,8 +229,6 @@ Each service exposes a **Swagger UI** at `/docs`, reachable through the gateway'
 
 ## ☸️ Deployment (k3s)
 
-Live service: **https://chinwag.duckdns.org**
-
 A pure-manifest Kubernetes deployment for **k3s** (no Helm required). All deployment artifacts live in [`infra/k3s`](infra/k3s).
 
 | Artifact | Purpose |
